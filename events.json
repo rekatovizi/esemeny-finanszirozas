@@ -1,0 +1,32 @@
+[
+    {
+        "eventName": "Betlehemezés",
+        "status": "inprogress",
+        "fundingGoal": 50000
+    },
+    {
+        "eventName": "LEGO-karácsonyfa építés",
+        "status": "cancelled",
+        "fundingGoal": 750000
+    },
+    {
+        "eventName": "Hógolyózás és szánkózás",
+        "status": "funded",
+        "fundingGoal": 0
+    },
+    {
+        "eventName": "Étel osztás",
+        "status": "funded",
+        "fundingGoal": 500000
+    },
+    {
+        "eventName": "Mikulásozás a Fő úti óvodában",
+        "status": "inprogress",
+        "fundingGoal": 100000
+    },
+    {
+        "eventName": "Osztálykarácsony",
+        "status": "inprogress",
+        "fundingGoal": 30000
+    }
+]

@@ -1,0 +1,6 @@
+tr.red > td{
+    background-color: red !important;
+}
+tr.green > td{
+    background-color: green !important;
+}
